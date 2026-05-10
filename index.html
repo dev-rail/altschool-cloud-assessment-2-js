@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-wrapper">
+        <form action="">
+          <div class="form-item">
+            <label for="name">FullName</label>
+            <input type="text" autocomplete="off" id="name" name="name" placeholder="Enter your name" />
+            <p class="error name-error"></p>
+          </div>
+          <div class="form-item">
+            <label for="email">Email</label>
+            <input type="email" autocomplete="off" id="email" name="email" placeholder="Enter your email" />
+            <p class="error email-error"></p>
+          </div>
+          <div class="form-item">
+            <label for="password">Password</label>
+            <input type="password" autocomplete="off" id="password" name="password" placeholder="Enter your password" />
+            <p class="error password-error"></p>
+          </div>
+          <div class="form-item">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" autocomplete="off" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" />
+            <p class="error confirmPassword-error"></p>
+          </div>
+          <div class="form-item">
+            <label>Age</label>
+            <input type="number" id="age" name="age" placeholder="Enter your age" />
+            <p class="error age-error"></p>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
